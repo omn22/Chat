@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F77EAB8-4179-458F-9757-D8AD92949579}|ChatApp.API\\ChatApp.API.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.api\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F77EAB8-4179-458F-9757-D8AD92949579}|ChatApp.API\\ChatApp.API.csproj|solutionrelative:chatapp.api\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.application\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|solutionrelative:chatapp.application\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1065652B-A7AA-4319-A1E8-ECF7D99D25B1}|ChatApp.Domin\\ChatApp.Domain.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.domin\\entities\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1065652B-A7AA-4319-A1E8-ECF7D99D25B1}|ChatApp.Domin\\ChatApp.Domain.csproj|solutionrelative:chatapp.domin\\entities\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F77EAB8-4179-458F-9757-D8AD92949579}|ChatApp.API\\ChatApp.API.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.api\\chathub\\chatservicehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F77EAB8-4179-458F-9757-D8AD92949579}|ChatApp.API\\ChatApp.API.csproj|solutionrelative:chatapp.api\\chathub\\chatservicehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F77EAB8-4179-458F-9757-D8AD92949579}|ChatApp.API\\ChatApp.API.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F77EAB8-4179-458F-9757-D8AD92949579}|ChatApp.API\\ChatApp.API.csproj|solutionrelative:chatapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.application\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|solutionrelative:chatapp.application\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|solutionrelative:chatapp.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1065652B-A7AA-4319-A1E8-ECF7D99D25B1}|ChatApp.Domin\\ChatApp.Domain.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.domin\\entities\\massage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1065652B-A7AA-4319-A1E8-ECF7D99D25B1}|ChatApp.Domin\\ChatApp.Domain.csproj|solutionrelative:chatapp.domin\\entities\\massage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|solutionrelative:chatapp.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|solutionrelative:chatapp.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|c:\\users\\omnia\\desktop\\chat\\chat\\chatapp.api\\chatapp.application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCCEE52B-7A30-409C-AAA1-C3F76680D00A}|ChatApp.Application\\ChatApp.Application.csproj|solutionrelative:chatapp.application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.API\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "ChatApp.API\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.API\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "ChatApp.API\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T03:13:18.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Massage.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Domin\\Entities\\Massage.cs",
+              "RelativeDocumentMoniker": "ChatApp.Domin\\Entities\\Massage.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Domin\\Entities\\Massage.cs",
+              "RelativeToolTip": "ChatApp.Domin\\Entities\\Massage.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T02:46:07.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "ChatApp.Application\\Services\\ChatService.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\Services\\ChatService.cs",
+              "RelativeToolTip": "ChatApp.Application\\Services\\ChatService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:58:36.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\DTOs\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "ChatApp.Application\\DTOs\\RegisterDTO.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\DTOs\\RegisterDTO.cs",
+              "RelativeToolTip": "ChatApp.Application\\DTOs\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:14:36.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatServiceHub.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.API\\ChatHub\\ChatServiceHub.cs",
+              "RelativeDocumentMoniker": "ChatApp.API\\ChatHub\\ChatServiceHub.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.API\\ChatHub\\ChatServiceHub.cs",
+              "RelativeToolTip": "ChatApp.API\\ChatHub\\ChatServiceHub.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAywC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T23:34:52.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IChatService.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\Interfaces\\IChatService.cs",
+              "RelativeDocumentMoniker": "ChatApp.Application\\Interfaces\\IChatService.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\Interfaces\\IChatService.cs",
+              "RelativeToolTip": "ChatApp.Application\\Interfaces\\IChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:27:05.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ChatApp.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "ChatApp.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:34:17.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "ChatApp.API\\Program.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.API\\Program.cs",
+              "RelativeToolTip": "ChatApp.API\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:14:25.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Chat.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Domin\\Entities\\Chat.cs",
+              "RelativeDocumentMoniker": "ChatApp.Domin\\Entities\\Chat.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Domin\\Entities\\Chat.cs",
+              "RelativeToolTip": "ChatApp.Domin\\Entities\\Chat.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:00:52.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "ChatApp.Application\\DTOs\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "ChatApp.Application\\DTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:46:16.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ChatApp.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\omnia\\Desktop\\chat\\Chat\\ChatApp.API\\ChatApp.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "ChatApp.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:48:30.77Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

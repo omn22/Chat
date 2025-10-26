@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ChatApp.Domin/1.0.0": {
+        "runtime": {
+          "ChatApp.Domin.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ChatApp.Domin/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

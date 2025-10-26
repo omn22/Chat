@@ -1,0 +1,11 @@
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\bin\Debug\net8.0\ChatApp.Domin.deps.json
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\bin\Debug\net8.0\ChatApp.Domin.dll
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\bin\Debug\net8.0\ChatApp.Domin.pdb
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\obj\Debug\net8.0\ChatApp.Domin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\obj\Debug\net8.0\ChatApp.Domin.AssemblyInfoInputs.cache
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\obj\Debug\net8.0\ChatApp.Domin.AssemblyInfo.cs
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\obj\Debug\net8.0\ChatApp.Domin.csproj.CoreCompileInputs.cache
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\obj\Debug\net8.0\ChatApp.Domin.dll
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\obj\Debug\net8.0\refint\ChatApp.Domin.dll
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\obj\Debug\net8.0\ChatApp.Domin.pdb
+C:\Users\omnia\Desktop\chat\Chat\ChatApp.API\ChatApp.Domin\obj\Debug\net8.0\ref\ChatApp.Domin.dll
